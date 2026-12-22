@@ -6,6 +6,11 @@ on:
   pull_request:
     branches: [ main ]
   workflow_dispatch:
+    inputs:
+      run_smoke:
+        description: 'Executar testes de produção pela Vercel (somente na main)'
+        type: boolean
+        default: false
 
 concurrency:
   group: ci-cd-frontend-${{ github.ref }}
@@ -238,89 +243,11 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-  deploy:
-    name: Deploy em Produção via SSH (WEB-04)
+  production-smoke:
+    name: Testes manuais de produção via Vercel (WEB-05)
     needs: build-docker
     runs-on: ubuntu-latest
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
-    environment: production
-
-    steps:
-      - name: Validar secrets e variáveis obrigatórias de deploy
-        env:
-          SSH_HOST: ${{ secrets.SSH_HOST }}
-          SSH_USER: ${{ secrets.SSH_USER }}
-          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
-          PROD_BASE_URL: ${{ vars.PROD_BASE_URL || secrets.PROD_BASE_URL }}
-        run: |
-          for var in SSH_HOST SSH_USER SSH_PRIVATE_KEY PROD_BASE_URL; do
-            if [ -z "${!var}" ]; then
-              echo "Erro: secret/variável ${var} não configurada no environment production."
-              exit 1
-            fi
-          done
-
-      - name: Deploy atômico na VPS via SSH
-        uses: appleboy/ssh-action@v1.1.0
-        env:
-          FRONTEND_IMAGE_TAG: ${{ needs.build-docker.outputs.sha_tag }}
-          DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
-          DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
-        with:
-          host: ${{ secrets.SSH_HOST }}
-          port: ${{ secrets.SSH_PORT || 22 }}
-          username: ${{ secrets.SSH_USER }}
-          key: ${{ secrets.SSH_PRIVATE_KEY }}
-          script_stop: true
-          envs: FRONTEND_IMAGE_TAG,DOCKERHUB_USERNAME,DOCKERHUB_TOKEN
-          script: |
-            set -euo pipefail
-            cd ~/app/iougurt
-
-            if [ -n "${DOCKERHUB_USERNAME:-}" ] && [ -n "${DOCKERHUB_TOKEN:-}" ]; then
-              echo "$DOCKERHUB_TOKEN" | docker login -u "$DOCKERHUB_USERNAME" --password-stdin
-            fi
-
-            PREV_IMAGE="$(docker inspect --format='{{.Config.Image}}' iougurt-frontend 2>/dev/null || true)"
-            TARGET_TAG="${FRONTEND_IMAGE_TAG:-latest}"
-
-            echo "Baixando imagem do Frontend (tag: ${TARGET_TAG})..."
-            FRONTEND_IMAGE_TAG="$TARGET_TAG" docker compose pull frontend
-
-            rollback() {
-              echo "Falha ao subir a nova versão do Frontend. Logs recentes:"
-              docker compose logs --tail=80 frontend || true
-              if [ -n "$PREV_IMAGE" ]; then
-                PREV_TAG="${PREV_IMAGE##*:}"
-                echo "Executando rollback para ${PREV_IMAGE}..."
-                FRONTEND_IMAGE_TAG="$PREV_TAG" docker compose up -d --wait --wait-timeout 90 --no-deps frontend || true
-              fi
-              exit 1
-            }
-
-            trap rollback ERR
-
-            FRONTEND_IMAGE_TAG="$TARGET_TAG" docker compose up -d --wait --wait-timeout 90 --no-deps frontend
-            docker compose exec -T frontend wget -qO- http://127.0.0.1:8080/nginx-health
-            docker compose exec -T frontend wget -qO- http://127.0.0.1:8080/api/health/ready
-
-            trap - ERR
-
-            if [ -f .env ]; then
-              if grep -q '^FRONTEND_IMAGE_TAG=' .env; then
-                sed -i "s/^FRONTEND_IMAGE_TAG=.*/FRONTEND_IMAGE_TAG=${TARGET_TAG}/" .env
-              else
-                echo "FRONTEND_IMAGE_TAG=${TARGET_TAG}" >> .env
-              fi
-            fi
-
-            docker image prune -f
-
-  post-deploy-smoke:
-    name: Testes de Regressão e Smoke Pós-Deploy (WEB-05)
-    needs: deploy
-    runs-on: ubuntu-latest
-    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.run_smoke
     environment: production
 
     steps:
@@ -342,7 +269,7 @@ jobs:
 
       - name: Executar Smoke Tests em Produção
         env:
-          PROD_BASE_URL: ${{ vars.PROD_BASE_URL || secrets.PROD_BASE_URL }}
+          PROD_BASE_URL: ${{ vars.PROD_BASE_URL || secrets.PROD_BASE_URL || 'https://frontend-six-jade-78.vercel.app' }}
           EXPECT_SWAGGER_DISABLED: ${{ vars.EXPECT_SWAGGER_DISABLED || 'true' }}
           SMOKE_REQUIRE_CREDENTIALS: ${{ vars.SMOKE_REQUIRE_CREDENTIALS || 'false' }}
           PROD_SMOKE_OWNER_EMAIL: ${{ secrets.PROD_SMOKE_OWNER_EMAIL }}
