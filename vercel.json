@@ -1,6 +1,14 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "VITE_API_URL=/api npm run build",
+  "headers": [
+    {
+      "source": "/api/:path*",
+      "headers": [{ "key": "Cache-Control", "value": "private, no-store" }]
+    }
+  ],
   "rewrites": [
+    { "source": "/api/:path*", "destination": "https://backend-tlpu.onrender.com/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }
