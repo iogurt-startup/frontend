@@ -49,17 +49,25 @@
 
 <circle cx="511" cy="172" r="6" fill="#fff"/>
 <path fill="none" d="M398 114q-23 23-16 38M531 130q15 47 5 58"/>
-<path fill="#f5a9c8" d="M458 218L383 246Q358 262 350 332L390 454H567Q617 430 602 335Q600 233 526 201L486 269Z"/>
-<path fill="#e91e8c" d="M450 217l6-7 30 42 30-52 15 4-45 78Z"/>
-<path d="M534 263q-38 24-32 96M404 269l14 50M437 375l14 42" fill="none"/>
-<path d="M505 303h54v39q-27 14-54 0Z" fill="#f5a9c8"/>
-<path d="M528 321h13m-7-7v14" stroke="white" stroke-width="5"/>
+<!-- Jaleco, gola e costura da manga -->
+<path fill="#f5a9c8" d="M453 215
+  C435 221 416 223 397 232 C371 244 357 269 352 305
+  L363 448 H539 C564 420 578 383 584 341
+  C586 282 568 223 525 201 L483 257 Z"/>
+<path fill="#e91e8c" d="M450 215 L457 206 L483 253 L517 196 L527 201 L483 275 Z"/>
+<!-- Tubo contínuo entre os auriculares e o auscultador. -->
+<path fill="none" stroke-width="5.2" d="M499 161
+  C492 196 486 226 470 254
+  C457 276 441 277 439 297 C436 318 425 332 408 338
+  C388 346 364 346 349 372"/>
+<circle cx="499" cy="161" r="4.5" fill="#30252f"/>
+
 <!-- Mesa e paciente -->
 <path d="M17 448H625Q631 448 630 457L626 472H13L9 456Q8 448 17 448Z" fill="#fff0f6"/>
 <path d="M45 473H600L591 506H56Z" fill="#fff0f6"/>
 <path d="M24 506h594M93 488h132m257 0h63" fill="none"/>
 <g transform="translate(300 454) scale(.912) translate(-300 -454)">
-<path d="M221 434Q175 400 195 355Q208 329 227 346Q191 367 246 392Z" class="lp-tail"/>
+<path d="M225 429C193 426 167 405 165 383C163 367 172 357 181 357C176 383 198 407 236 413Z" class="lp-tail"/>
 <path d="M251 321L249 350Q212 373 222 424Q188 445 220 451H369Q406 445 376 417Q387 377 351 350L349 321Z"/>
 <path d="M248 379l2 48Q225 454 263 454Q296 455 283 428L288 401M314 401l5 27Q305 455 338 454Q375 454 352 427l3-48"/>
 <path d="M249 319Q300 347 351 319L352 350Q300 377 248 350Z" fill="#e91e8c"/>
@@ -74,17 +82,31 @@
 <path d="M284 308q7 8 16-5 9 13 16 5" fill="white"/>
 </g>
 </g>
-<!-- Braços e estetoscópio -->
-<path fill="#fff" d="M73 346L72 410Q77 451 131 449L222 426Q244 427 250 412L254 393Q256 382 244 380Q221 368 201 394L146 392L142 350Z"/>
-<path d="M231 390l17 4M229 400l18 4M217 383q13-19 22-13l-6 8M146 392l-15 5" fill="none"/>
-<path d="M53 310l-3 41 95 12 12-66M52 343l94 11" fill="#fff0f6"/>
-<path d="M499 161Q482 303 424 299Q397 289 406 232" fill="none" stroke-width="6"/>
-<circle cx="499" cy="161" r="5" fill="#30252f"/>
-<path d="M424 299Q450 411 496 429Q543 451 553 412Q560 362 500 387Q443 412 353 379" fill="none" stroke-width="8"/>
-<circle cx="349" cy="379" r="21" fill="#30252f"/><circle cx="349" cy="379" r="14" fill="#fff0f6"/>
-<path fill="#fff" d="M516 324L501 375L406 367Q390 352 364 355Q349 355 353 367L345 370Q336 377 346 385Q343 394 352 396Q352 410 377 410L399 404Q478 451 536 443Q580 441 595 342Z"/>
-<path d="M353 367l22 1m-29 17 23-3m-17 14 21-3m128-18 13 7" fill="none"/>
-<path fill="#f5a9c8" d="M523 277L495 333L601 362L602 330M502 324l96 27"/>
+<!-- O polegar faz parte do contorno branco da mão do tutor. -->
+<path fill="#fff" d="M74 344 L74 408
+  C74 434 95 454 127 448 L222 424
+  C238 424 247 415 248 405 L250 393
+  C251 385 243 381 235 380 L226 379
+  C229 373 230 367 225 366 C218 364 210 375 207 383 L199 394
+  L146 392 L141 347 Z"/>
+<path fill="none" d="M227 393 L242 396 M225 404 L239 407 M146 392 L134 396"/>
+<path fill="#fff0f6" d="M53 310 L50 351 L145 363 L157 297 M52 343 L146 354"/>
+
+<circle cx="349" cy="377" r="17" fill="#30252f"/>
+<circle cx="349" cy="377" r="10.5" fill="#fff0f6"/>
+
+<!-- Braço flexionado. A abertura da manga acompanha o braço. -->
+<path fill="#fff" d="M513 326
+  C509 346 504 359 503 374
+  C470 378 432 373 399 367 C386 360 374 354 360 355
+  C351 355 347 360 350 366 C341 368 339 376 345 382
+  C341 388 346 395 352 396 C355 404 368 405 378 404 L398 398
+  C434 419 483 438 523 432 C558 428 572 405 575 379 L580 339 Z"/>
+<path fill="none" d="M350 366 L368 367 M345 382 L366 380 M352 396 L369 393 M503 374 Q510 374 518 380"/>
+<path fill="#f5a9c8" d="M540 241
+  C521 253 510 284 503 305 L496 325
+  Q533 344 585 345 C588 319 582 289 573 269 C565 252 554 240 540 241 Z"/>
+<path fill="none" d="M499 318 Q537 335 585 337"/>
 <g fill="#e91e8c" stroke="none" class="lp-love"><path d="M310 190C282 150 254 196 311 216C363 176 315 160 310 190Z"/></g>
 <g fill="#f5a9c8" stroke="#e91e8c" stroke-width="2"><use href="#sparkle" transform="translate(45 152)"/><use href="#sparkle" transform="translate(594 163) scale(.8)"/><use href="#sparkle" transform="translate(66 126) scale(.44)"/></g>
 </svg>
