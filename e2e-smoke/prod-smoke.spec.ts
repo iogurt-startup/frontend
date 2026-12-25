@@ -94,11 +94,13 @@ test.describe('WEB-05 — Smoke Tests e Regressão Pós-Deploy em Produção', (
     const monitor = attachProdMonitor(page, baseOrigin)
 
     await page.goto('/')
-    await expect(page.locator('.landing-logo')).toContainText('iougurt')
+    await expect(page.locator('header .landing-logo')).toContainText('iougurt')
     await expect(page.locator('.landing-login-btn')).toBeVisible()
     await expect(
-      page.locator('h1', { hasText: 'Transforme a gestão da sua clínica' }),
+      page.locator('h1', { hasText: 'Menos papelada.' }),
     ).toBeVisible()
+
+    await expect(page.locator('.lp-hero .lp-primary')).toHaveAttribute('href', '/register')
 
     // Abre dropdown de Login -> Veterinário (/login)
     await page.locator('.landing-login-btn').click()

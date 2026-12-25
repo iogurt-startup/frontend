@@ -1,0 +1,90 @@
+<svg viewBox="0 0 640 540" xmlns="http://www.w3.org/2000/svg" fill="#fff" stroke="#30252f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Veterinária ausculta um filhote de maltês com o tutor ao lado">
+<defs>
+
+<path id="sparkle" d="M0-17Q1-2 13 0Q1 1 0 17Q-2 2-13 0Q-2-1 0-17Z"/>
+</defs>
+<!-- Parede do consultório -->
+<path fill="#fff0f6" stroke="none" d="M62 448C-23 319 89 23 337 35C589 38 666 322 573 457Z"/>
+<g stroke="#f5a9c8" stroke-width="2.5"><g transform="translate(63 -15) scale(.83)">
+<rect x="250" y="74" width="95" height="109" rx="6"/><rect x="258" y="82" width="79" height="93" rx="3" fill="#fff"/>
+<g transform="translate(297 126) rotate(-12)" fill="#f5a9c8" stroke="none">
+<ellipse cx="-23" cy="-3" rx="6" ry="9" transform="rotate(-22)"/><ellipse cx="-9" cy="-13" rx="6.5" ry="10"/><ellipse cx="9" cy="-13" rx="6.5" ry="10"/><ellipse cx="23" cy="-3" rx="6" ry="9" transform="rotate(22)"/>
+<path d="M-18 18Q-21 11-9 2Q0-7 9 2Q22 13 18 19Q16 24 7 21Q0 19-7 21Q-15 24-18 18"/>
+</g>
+</g><path d="M14 291h100v8H14zM540 254h83v8h-83z"/>
+<path d="M26 290l-4-32h43l-4 32ZM20 252h47v8H20Z"/>
+<path d="M43 251Q9 243 10 216Q35 217 43 251Q35 204 52 197Q67 214 43 251Q56 228 73 232Q72 248 43 251" fill="#f5a9c8"/>
+<path d="M558 254v-37l6-8v-7h18v8l6 7v37Z M562 196h22v7h-22Z M558 225h30v18h-30z M597 254v-26h19v26z M596 220h21v8h-21z"/>
+<path d="M568 234h10m-5-5v10" stroke-width="4"/>
+</g>
+<!-- Tutor -->
+<path fill="#fff" d="M122 167L86 240Q102 271 168 262L164 211Z"/>
+
+<path fill="#fff0f6" d="M95 229Q112 266 167 258Q211 276 232 345L252 450H54Q12 380 48 278Q60 247 95 229Z"/>
+<path fill="#fff" d="M93 222Q109 259 166 251L174 267Q110 280 79 234Z"/>
+<g transform="rotate(14 162 167)">
+<path fill="#fff" d="M101 154Q107 83 185 92Q225 99 221 148L217 162L231 180Q234 187 216 188Q213 231 180 232Q144 229 128 187L111 180Z"/>
+<path fill="#30252f" d="M112 191Q84 181 85 148Q58 132 79 108Q66 86 97 80Q101 47 134 63Q152 36 176 59Q198 39 213 66Q246 57 242 86Q259 116 221 124Q193 127 169 105Q158 137 136 143L136 174L115 172Z"/>
+<path d="M83 93q-23-9-20 13M189 55q7-20 25-14" fill="none"/>
+<path fill="#30252f" d="M124 166L136 161C136 185 147 204 172 200Q191 181 215 192C222 223 204 240 181 240C145 240 121 211 124 166Z"/>
+<path fill="#fff" d="M132 172C124 152 102 155 102 173C102 185 115 197 130 190"/>
+<path d="M113 172Q120 169 123 180" fill="none"/>
+<path d="M180 204q12 9 23-1" stroke="#fff" fill="none"/>
+<path d="M169 143q11-8 22-3" stroke-width="6" fill="none"/>
+<ellipse cx="185" cy="158" rx="4.2" ry="6.8" fill="#30252f" stroke="none"/>
+
+<path stroke="#fff" stroke-width="1.6" fill="none" d="M88 125Q79 112 96 105M109 88Q117 68 139 79M195 85q17 17 32 3M104 139Q117 137 127 122"/>
+</g>
+<!-- Veterinária -->
+<path fill="#30252f" d="M489 87Q474 49 506 34Q515 10 548 27Q588 19 591 51Q615 77 590 99Q589 129 542 119L520 105Z"/>
+<path fill="none" d="M580 39Q599 25 606 51M592 95q23 15 24-9M503 48Q479 20 467 48"/>
+<path fill="#f5a9c8" d="M492 66q50-15 69 43l-16 14-58-39Z"/>
+<path fill="#30252f" d="M399 159Q361 131 395 89Q429 36 505 62Q548 77 551 127Q560 161 519 203L447 211Z"/>
+<path stroke="#fff" stroke-width="1.8" fill="none" d="M511 42q18-13 33 3M580 56q12 23-8 35M485 75q40 14 45 54M396 122q6-31 51-44"/>
+<path fill="#fff" d="M457 183L452 244L497 267L535 217L497 158Z"/>
+<path fill="#30252f" d="M455 228l2-37 31-18Q483 208 455 228Z"/>
+<path fill="#fff" d="M399 129Q427 123 434 91Q457 130 494 133L497 151Q522 125 524 151Q525 171 492 175Q476 206 445 210Q411 215 399 180L387 179Q378 176 389 163L399 150Z"/>
+<path fill="none" d="M505 157l8-7M409 155q5 7 13 0M410 156l-4-3M416 186q11 6 18-7"/>
+<path stroke-width="5" fill="none" d="M410 137q8-5 20 3"/>
+
+<circle cx="511" cy="172" r="6" fill="#fff"/>
+<path fill="none" d="M398 114q-23 23-16 38M531 130q15 47 5 58"/>
+<path fill="#f5a9c8" d="M458 218L383 246Q358 262 350 332L390 454H567Q617 430 602 335Q600 233 526 201L486 269Z"/>
+<path fill="#e91e8c" d="M450 217l6-7 30 42 30-52 15 4-45 78Z"/>
+<path d="M534 263q-38 24-32 96M404 269l14 50M437 375l14 42" fill="none"/>
+<path d="M505 303h54v39q-27 14-54 0Z" fill="#f5a9c8"/>
+<path d="M528 321h13m-7-7v14" stroke="white" stroke-width="5"/>
+<!-- Mesa e paciente -->
+<path d="M17 448H625Q631 448 630 457L626 472H13L9 456Q8 448 17 448Z" fill="#fff0f6"/>
+<path d="M45 473H600L591 506H56Z" fill="#fff0f6"/>
+<path d="M24 506h594M93 488h132m257 0h63" fill="none"/>
+<g transform="translate(300 454) scale(.912) translate(-300 -454)">
+<path d="M221 434Q175 400 195 355Q208 329 227 346Q191 367 246 392Z" class="lp-tail"/>
+<path d="M251 321L249 350Q212 373 222 424Q188 445 220 451H369Q406 445 376 417Q387 377 351 350L349 321Z"/>
+<path d="M248 379l2 48Q225 454 263 454Q296 455 283 428L288 401M314 401l5 27Q305 455 338 454Q375 454 352 427l3-48"/>
+<path d="M249 319Q300 347 351 319L352 350Q300 377 248 350Z" fill="#e91e8c"/>
+<g class="lp-maltese">
+<path d="M252 253Q218 246 207 297Q196 356 233 343Q255 333 252 290M348 253Q382 246 393 297Q404 356 367 343Q345 333 348 290"/>
+<path d="M235 287Q232 236 278 230Q281 219 300 225Q315 216 324 230Q368 237 365 287C389 361 211 361 235 287Z"/>
+<g fill="#30252f" stroke="none">
+<g class="lp-blink"><ellipse cx="271" cy="286" rx="5.6" ry="7"/><ellipse cx="329" cy="286" rx="5.6" ry="7"/></g>
+<path d="M290 298C287 290 313 290 310 298Q300 312 290 298"/>
+</g>
+<path d="M292 311v5a8 8 0 0 0 16 0v-5" fill="#f5a9c8"/>
+<path d="M284 308q7 8 16-5 9 13 16 5" fill="white"/>
+</g>
+</g>
+<!-- Braços e estetoscópio -->
+<path fill="#fff" d="M73 346L72 410Q77 451 131 449L222 426Q244 427 250 412L254 393Q256 382 244 380Q221 368 201 394L146 392L142 350Z"/>
+<path d="M231 390l17 4M229 400l18 4M217 383q13-19 22-13l-6 8M146 392l-15 5" fill="none"/>
+<path d="M53 310l-3 41 95 12 12-66M52 343l94 11" fill="#fff0f6"/>
+<path d="M499 161Q482 303 424 299Q397 289 406 232" fill="none" stroke-width="6"/>
+<circle cx="499" cy="161" r="5" fill="#30252f"/>
+<path d="M424 299Q450 411 496 429Q543 451 553 412Q560 362 500 387Q443 412 353 379" fill="none" stroke-width="8"/>
+<circle cx="349" cy="379" r="21" fill="#30252f"/><circle cx="349" cy="379" r="14" fill="#fff0f6"/>
+<path fill="#fff" d="M516 324L501 375L406 367Q390 352 364 355Q349 355 353 367L345 370Q336 377 346 385Q343 394 352 396Q352 410 377 410L399 404Q478 451 536 443Q580 441 595 342Z"/>
+<path d="M353 367l22 1m-29 17 23-3m-17 14 21-3m128-18 13 7" fill="none"/>
+<path fill="#f5a9c8" d="M523 277L495 333L601 362L602 330M502 324l96 27"/>
+<g fill="#e91e8c" stroke="none" class="lp-love"><path d="M310 190C282 150 254 196 311 216C363 176 315 160 310 190Z"/></g>
+<g fill="#f5a9c8" stroke="#e91e8c" stroke-width="2"><use href="#sparkle" transform="translate(45 152)"/><use href="#sparkle" transform="translate(594 163) scale(.8)"/><use href="#sparkle" transform="translate(66 126) scale(.44)"/></g>
+</svg>
