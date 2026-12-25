@@ -41,7 +41,7 @@
 <path fill="#f5a9c8" d="M492 66q50-15 69 43l-16 14-58-39Z"/>
 <path fill="#30252f" d="M399 159Q361 131 395 89Q429 36 505 62Q548 77 551 127Q560 161 519 203L447 211Z"/>
 <path stroke="#fff" stroke-width="1.8" fill="none" d="M511 42q18-13 33 3M580 56q12 23-8 35M485 75q40 14 45 54M396 122q6-31 51-44"/>
-<path fill="#fff" d="M457 183L452 244L497 267L535 217L497 158Z"/>
+<path fill="#fff" d="M457 183L453 220L474 246L519 207Q503 191 497 158Z"/>
 <path fill="#30252f" d="M455 228l2-37 31-18Q483 208 455 228Z"/>
 <path fill="#fff" d="M399 129Q427 123 434 91Q457 130 494 133L497 151Q522 125 524 151Q525 171 492 175Q476 206 445 210Q411 215 399 180L387 179Q378 176 389 163L399 150Z"/>
 <path fill="none" d="M505 157l8-7M409 155q5 7 13 0M410 156l-4-3M416 186q11 6 18-7"/>
@@ -49,12 +49,16 @@
 
 <circle cx="511" cy="172" r="6" fill="#fff"/>
 <path fill="none" d="M398 114q-23 23-16 38M531 130q15 47 5 58"/>
-<!-- Jaleco, gola e costura da manga -->
-<path fill="#f5a9c8" d="M453 215
-  C435 221 416 223 397 232 C371 244 357 269 352 305
-  L363 448 H539 C564 420 578 383 584 341
-  C586 282 568 223 525 201 L483 257 Z"/>
-<path fill="#e91e8c" d="M450 215 L457 206 L483 253 L517 196 L527 201 L483 275 Z"/>
+<!-- O jaleco acompanha a postura de perfil e a inclinação para a frente. -->
+<path fill="#f5a9c8" d="M455 215
+  C432 219 416 228 405 245
+  C391 265 386 292 380 318
+  C375 366 396 409 409 448
+  H511 C526 420 536 390 541 351
+  C547 303 542 250 527 220
+  C523 211 518 205 514 201
+  L474 249 Z"/>
+<path fill="#e91e8c" d="M451 216 L457 209 L474 242 L513 198 L519 204 L473 257 Z"/>
 <!-- Tubo contínuo entre os auriculares e o auscultador. -->
 <path fill="none" stroke-width="5.2" d="M499 161
   C492 196 486 226 470 254
@@ -94,18 +98,20 @@
 <circle cx="349" cy="377" r="17" fill="#30252f"/>
 <circle cx="349" cy="377" r="10.5" fill="#fff0f6"/>
 
-<!-- Braço flexionado. A abertura da manga acompanha o braço. -->
-<path fill="#fff" d="M513 326
-  C509 346 504 359 503 374
-  C470 378 432 373 399 367 C386 360 374 354 360 355
+<!-- Braço flexionado, com o cotovelo próximo ao tronco. -->
+<path fill="#fff" d="M478 318
+  C476 335 473 352 470 366
+  C447 373 421 373 399 367 C386 360 374 354 360 355
   C351 355 347 360 350 366 C341 368 339 376 345 382
   C341 388 346 395 352 396 C355 404 368 405 378 404 L398 398
-  C434 419 483 438 523 432 C558 428 572 405 575 379 L580 339 Z"/>
-<path fill="none" d="M350 366 L368 367 M345 382 L366 380 M352 396 L369 393 M503 374 Q510 374 518 380"/>
-<path fill="#f5a9c8" d="M540 241
-  C521 253 510 284 503 305 L496 325
-  Q533 344 585 345 C588 319 582 289 573 269 C565 252 554 240 540 241 Z"/>
-<path fill="none" d="M499 318 Q537 335 585 337"/>
+  C427 411 460 422 489 416
+  C523 410 538 391 539 357 L541 330 Z"/>
+<path fill="none" d="M350 366 L368 367 M345 382 L366 380 M352 396 L369 393 M470 366 Q479 364 486 370"/>
+<path fill="#f5a9c8" d="M498 233
+  C475 242 468 286 467 319
+  Q502 335 545 335 C545 306 545 282 535 258
+  C527 240 512 229 498 233 Z"/>
+<path fill="none" d="M468 312 Q505 328 545 328"/>
 <g fill="#e91e8c" stroke="none" class="lp-love"><path d="M310 190C282 150 254 196 311 216C363 176 315 160 310 190Z"/></g>
 <g fill="#f5a9c8" stroke="#e91e8c" stroke-width="2"><use href="#sparkle" transform="translate(45 152)"/><use href="#sparkle" transform="translate(594 163) scale(.8)"/><use href="#sparkle" transform="translate(66 126) scale(.44)"/></g>
 </svg>
