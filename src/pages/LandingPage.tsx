@@ -14,7 +14,7 @@ import {
   Stethoscope,
   X,
 } from 'lucide-react'
-import consultation from '../assets/landing/consultation.svg?raw'
+import { AgendaPreview } from './AgendaPreview'
 import '../styles/landing.css'
 
 const links = [
@@ -159,7 +159,7 @@ function Header() {
   )
 }
 function Demo() {
-  const [selected, select] = useState(0)
+  const [selected, select] = useState(1)
   const current = features[selected]
   return (
     <section id="sobre" className="lp-section lp-demo">
@@ -239,10 +239,7 @@ export function LandingPage() {
               </a>
             </div>
           </div>
-          <div
-            className="lp-art"
-            dangerouslySetInnerHTML={{ __html: consultation }}
-          />
+          <AgendaPreview />
         </section>
         <Demo />
         <section id="duvidas" className="lp-section lp-questions">
