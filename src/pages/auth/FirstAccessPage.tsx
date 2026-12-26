@@ -18,7 +18,7 @@ type TokenState =
   | { status: 'valid'; email: string; role: VerifyTokenResponse['role'] }
   | { status: 'invalid'; message: string }
 
-const INVALID_LINK_MESSAGE = 'Link expirado ou já utilizado. Peça um novo convite à clínica.'
+const INVALID_LINK_MESSAGE = 'Link expirado ou já utilizado. Se ainda não definiu sua senha, solicite um novo link de cadastro.'
 
 // Token inexistente (404) ou expirado/usado (400) recebem a mensagem amigável;
 // outros erros (ex.: 429 do rate limit) mostram a mensagem da API
@@ -135,6 +135,7 @@ export function FirstAccessPage() {
             <Link to="/portal/login" className="btn btn-primary auth-submit w-full">
               Ir para o login
             </Link>
+            <Link to="/portal/cadastro" className="auth-footer-link">Solicitar novo link de cadastro</Link>
           </>
         )}
 

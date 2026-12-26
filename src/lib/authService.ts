@@ -28,6 +28,10 @@ export const authService = {
     return response.data
   },
 
+  async registerTutor(data: { email: string; clinicCode: string }): Promise<void> {
+    await api.post('/auth/register/tutor', data)
+  },
+
   async refresh(): Promise<AuthResponse> {
     const response = await api.post<AuthResponse>('/auth/refresh', {})
     return response.data

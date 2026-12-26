@@ -129,6 +129,10 @@ export function TutorLoginPage() {
             {loading ? <span className="spinner" /> : 'Entrar no portal'}
           </button>
 
+          <div className="auth-switch text-center">
+            Primeiro acesso? <Link to="/portal/cadastro">Criar conta</Link>
+          </div>
+
           <div className="auth-footer">
             <Link to="/login" className="auth-footer-link">
               Sou da equipe da clinica

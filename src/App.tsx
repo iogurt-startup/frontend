@@ -10,6 +10,7 @@ import { RegisterPage } from './pages/auth/RegisterPage'
 import { ForgotPasswordPage } from './pages/auth/ForgotPasswordPage'
 import { ResetPasswordPage } from './pages/auth/ResetPasswordPage'
 import { FirstAccessPage } from './pages/auth/FirstAccessPage'
+import { TutorRegisterPage } from './pages/auth/TutorRegisterPage'
 import { TutorLoginPage } from './pages/auth/TutorLoginPage'
 
 // Layout
@@ -114,6 +115,15 @@ export default function App() {
           element={
             <PublicRoute>
               <TutorLoginPage />
+            </PublicRoute>
+          }
+        />
+
+        <Route
+          path="/portal/cadastro"
+          element={
+            <PublicRoute>
+              <TutorRegisterPage />
             </PublicRoute>
           }
         />
