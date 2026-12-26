@@ -74,7 +74,7 @@ const questions = [
   ],
   [
     'Já sou cliente de uma clínica. Onde entro?',
-    'Escolha “Portal do tutor” no menu e use os dados de acesso vinculados ao seu cadastro na clínica. Se precisar de ajuda no primeiro acesso, fale com a equipe que atende seu pet.',
+    'Abra o “Portal do tutor” no menu. No primeiro acesso, escolha “Criar conta” e informe o e-mail cadastrado na clínica e a sigla fornecida pela equipe. Use o link recebido por e-mail para definir sua senha.',
   ],
   [
     'Consigo acessar pelo celular?',
